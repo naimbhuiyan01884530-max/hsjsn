@@ -1,0 +1,6 @@
+{
+  "name": "Offline PDF Locker",
+  "description": "100% offline Android app to lock, change, or remove PDF passwords using strict AES-256 encryption and zero permissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

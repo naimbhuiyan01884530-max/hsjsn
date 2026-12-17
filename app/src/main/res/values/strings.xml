@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offline PDF Locker</string>
+    <string name="app_subtitle">100% Offline • Strict AES-256 • Zero Permissions</string>
+    <string name="section_file">1. Choose PDF Document</string>
+    <string name="btn_select_pdf">Select PDF File</string>
+    <string name="no_file_selected">No PDF selected yet</string>
+    <string name="lock_status_none">Status: Waiting for file</string>
+    <string name="lock_status_checking">Status: Inspecting PDF security…</string>
+    <string name="lock_status_locked">Status: Password-protected (Encrypted)</string>
+    <string name="lock_status_unlocked">Status: Unlocked (Not encrypted)</string>
+    <string name="section_mode">2. Select Action</string>
+    <string name="mode_lock">Lock</string>
+    <string name="mode_change">Change</string>
+    <string name="mode_remove">Remove</string>
+    <string name="section_passwords">3. Credentials</string>
+    <string name="label_current_password">Current Password</string>
+    <string name="hint_current_password">Enter current PDF password</string>
+    <string name="label_new_password">New Password</string>
+    <string name="hint_new_password">Enter new AES-256 password</string>
+    <string name="label_confirm_password">Confirm New Password</string>
+    <string name="hint_confirm_password">Re-enter new password</string>
+    <string name="strength_default">Password Strength: —</string>
+    <string name="strength_weak">Password Strength: Weak</string>
+    <string name="strength_medium">Password Strength: Medium</string>
+    <string name="strength_strong">Password Strength: Very Strong</string>
+    <string name="btn_show_passwords">Show Passwords</string>
+    <string name="btn_hide_passwords">Hide Passwords</string>
+    <string name="action_lock">Lock PDF (AES-256) &amp; Save</string>
+    <string name="action_change">Change Password (AES-256) &amp; Save</string>
+    <string name="action_remove">Remove Password &amp; Save</string>
+    <string name="status_ready">Select a PDF file and choose an action to begin.</string>
+</resources>
